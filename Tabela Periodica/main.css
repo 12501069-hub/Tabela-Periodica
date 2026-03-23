@@ -1,0 +1,26 @@
+.table1 {width: 90%;
+height: 100vh;
+margin: auto;}
+
+.border{text-align: center;
+}
+
+td{width: 5%;
+height: 8vh;
+border: solid;}
+.semborda{border-color: white;}
+
+.metaisalcalinos{background-color: rgb(243, 201, 85);}
+.naometais{background-color: rgb(149, 221, 76);}
+.gasesnobres{background-color: aquamarine;}
+.metaisterosos{background-color: coral;}
+.semimetais{background-color: rgb(15, 202, 202);}
+.halogenios{background-color: cornflowerblue;}
+.outrosmetais{background-color: rgb(30, 86, 238);}
+.metaisdetransicao{background-color: rgb(194, 109, 154);}
+.latannidios{background-color: rgb(77, 207, 240);}
+.actinidios{background-color: rgb(233, 58, 166);}
+.div1{width: 25px;
+height: 25px;
+border-radius: 3px;
+margin-left: 25px;}
